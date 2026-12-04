@@ -7,8 +7,6 @@ This project was presented at the 2023 Conference on Statistical Practice in San
 
 ## Model Specification
 
-### Bayesian Hierarchical Model for Outcome misclassification
-
 Let <i>Z<sub>i</sub></i> denote the true unobserved binary PTB status for pregnancy <i>i</i>. The probability of PTB (<i>p<sub>i</sub></i>) is modeled via logistic regression:
 
 <p align="center"><img src="https://latex.codecogs.com/svg.image?Z_i%20%5Csim%20%5Ctext%7BBern%7D%28p_i%29%20%5Cqquad%20%5Clog%5Cleft%28%5Cfrac%7Bp_i%7D%7B1-p_i%7D%5Cright%29%20%3D%20%5Cboldsymbol%7BX%7D_i%27%5Cboldsymbol%7B%5Cbeta%7D" /></p>
